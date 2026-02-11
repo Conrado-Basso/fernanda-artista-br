@@ -35,7 +35,7 @@ body {
 .hero-top {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   gap: 1rem;
 }
 
@@ -45,33 +45,6 @@ body {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #b7d0ff;
-}
-
-.header-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.8rem;
-}
-
-.main-nav {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.nav-link {
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.06);
-  color: #fff;
-  border-radius: 999px;
-  padding: 0.45rem 0.95rem;
-  cursor: pointer;
-  font: inherit;
-}
-
-.nav-link.is-active {
-  border-color: rgba(58, 174, 255, 0.6);
-  background: rgba(58, 174, 255, 0.2);
 }
 
 .language-picker {
@@ -91,7 +64,7 @@ body {
 
 .hero-copy {
   margin-top: 2rem;
-  max-width: 690px;
+  max-width: 650px;
 }
 
 .hero-copy h1 {
@@ -118,8 +91,7 @@ body {
 }
 
 .gallery-section,
-.contact-section,
-.about-section {
+.contact-section {
   margin-top: 3rem;
 }
 
@@ -140,8 +112,7 @@ h2 {
   gap: 1rem;
 }
 
-.art-card,
-.about-card {
+.art-card {
   background: rgba(13, 16, 30, 0.75);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 1rem;
@@ -149,8 +120,7 @@ h2 {
   transition: transform 200ms ease, border-color 200ms ease;
 }
 
-.art-card:hover,
-.about-card:hover {
+.art-card:hover {
   transform: translateY(-4px);
   border-color: rgba(58, 174, 255, 0.65);
 }
@@ -161,27 +131,17 @@ h2 {
   object-fit: cover;
 }
 
-.card-content,
-.about-card {
+.card-content {
   padding: 1rem;
 }
 
-.card-content h3,
-.about-card h3 {
+.card-content h3 {
   margin: 0 0 0.4rem;
 }
 
-.card-content p,
-.about-card p {
+.card-content p {
   margin: 0;
   color: #ced0de;
-}
-
-.about-grid {
-  margin-top: 1.2rem;
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
 .contact-form {
@@ -217,10 +177,6 @@ h2 {
   cursor: pointer;
 }
 
-.is-hidden {
-  display: none;
-}
-
 footer {
   margin-top: 3rem;
   text-align: center;
@@ -235,14 +191,6 @@ footer {
 
   .hero-top {
     flex-direction: column;
-  }
-
-  .header-actions {
-    width: 100%;
     align-items: flex-start;
-  }
-
-  .main-nav {
-    flex-wrap: wrap;
   }
 }

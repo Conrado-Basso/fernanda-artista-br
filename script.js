@@ -1,8 +1,6 @@
 const translations = {
   'pt-BR': {
     languageLabel: 'Idioma',
-    menuHome: 'Início',
-    menuAbout: 'Sobre a artista',
     brand: 'Fernanda Arte Contemporânea',
     heroTitle: 'Expressões visuais que transformam espaços e sentimentos',
     heroDescription:
@@ -19,27 +17,10 @@ const translations = {
     formSubject: 'Assunto',
     formMessage: 'Mensagem',
     formButton: 'Enviar e-mail',
-    aboutHeroTitle: 'Conheça a artista por trás das obras',
-    aboutHeroDescription:
-      'Uma página dedicada à trajetória, linguagem visual e exposições que marcam o trabalho autoral de Fernanda.',
-    aboutTitle: 'Sobre Fernanda',
-    aboutDescription:
-      'Fernanda é uma artista visual brasileira que explora memória, natureza e movimento por meio de camadas cromáticas e texturas expressivas.',
-    aboutJourneyTitle: 'Trajetória',
-    aboutJourneyText:
-      'Com formação em artes visuais e atuação em projetos independentes, Fernanda desenvolveu uma assinatura estética que combina abstrato contemporâneo e referências orgânicas.',
-    aboutStyleTitle: 'Estilo artístico',
-    aboutStyleText:
-      'Suas obras unem pinceladas gestuais, contrastes de luz e paletas intensas para criar composições imersivas que convidam o público à contemplação.',
-    aboutExhibitionsTitle: 'Exposições e projetos',
-    aboutExhibitionsText:
-      'Participou de mostras coletivas e residências criativas, além de produzir peças comissionadas para ambientes residenciais e corporativos.',
     footer: '© 2026 Fernanda Arte Contemporânea. Todos os direitos reservados.',
   },
   en: {
     languageLabel: 'Language',
-    menuHome: 'Home',
-    menuAbout: 'About the artist',
     brand: 'Fernanda Contemporary Art',
     heroTitle: 'Visual expressions that transform spaces and feelings',
     heroDescription:
@@ -56,21 +37,6 @@ const translations = {
     formSubject: 'Subject',
     formMessage: 'Message',
     formButton: 'Send email',
-    aboutHeroTitle: 'Meet the artist behind the artworks',
-    aboutHeroDescription:
-      'A dedicated page with Fernanda’s journey, visual language, and exhibitions behind her original body of work.',
-    aboutTitle: 'About Fernanda',
-    aboutDescription:
-      'Fernanda is a Brazilian visual artist exploring memory, nature, and movement through expressive textures and layered color.',
-    aboutJourneyTitle: 'Journey',
-    aboutJourneyText:
-      'With a background in visual arts and independent projects, Fernanda developed a signature style blending contemporary abstraction with organic references.',
-    aboutStyleTitle: 'Artistic style',
-    aboutStyleText:
-      'Her artworks combine gestural brushstrokes, light contrast, and intense palettes to create immersive compositions that invite contemplation.',
-    aboutExhibitionsTitle: 'Exhibitions and projects',
-    aboutExhibitionsText:
-      'She has taken part in collective exhibitions and creative residencies, while also producing commissioned works for residential and corporate spaces.',
     footer: '© 2026 Fernanda Contemporary Art. All rights reserved.',
   },
 };
@@ -121,10 +87,7 @@ const artworks = {
 const languageSelect = document.getElementById('language-select');
 const galleryGrid = document.getElementById('gallery-grid');
 const contactForm = document.getElementById('contact-form');
-const navLinks = document.querySelectorAll('.nav-link');
-const pageSections = document.querySelectorAll('[data-page]');
 let currentLanguage = 'pt-BR';
-let currentPage = 'home';
 
 function applyTranslations() {
   const t = translations[currentLanguage];
@@ -157,26 +120,6 @@ function renderGallery() {
   });
 }
 
-function setPage(route) {
-  currentPage = route;
-
-  pageSections.forEach((section) => {
-    const shouldShow = section.getAttribute('data-page') === route;
-    section.classList.toggle('is-hidden', !shouldShow);
-  });
-
-  navLinks.forEach((link) => {
-    const active = link.getAttribute('data-route') === route;
-    link.classList.toggle('is-active', active);
-  });
-}
-
-navLinks.forEach((link) => {
-  link.addEventListener('click', () => {
-    setPage(link.getAttribute('data-route'));
-  });
-});
-
 languageSelect.addEventListener('change', (event) => {
   currentLanguage = event.target.value;
   applyTranslations();
@@ -197,4 +140,3 @@ contactForm.addEventListener('submit', (event) => {
 });
 
 applyTranslations();
-setPage(currentPage);
