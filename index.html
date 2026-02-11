@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fernanda | Galeria de Arte</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-top">
+          <p class="brand" data-i18n="brand"></p>
+
+          <div class="header-actions">
+            <nav class="main-nav" aria-label="Navegação principal">
+              <button type="button" class="nav-link is-active" data-route="home" data-i18n="menuHome"></button>
+              <button type="button" class="nav-link" data-route="about" data-i18n="menuAbout"></button>
+            </nav>
+
+            <label class="language-picker" for="language-select">
+              <span data-i18n="languageLabel"></span>
+              <select id="language-select">
+                <option value="pt-BR">Português (Brasil)</option>
+                <option value="en">English</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="hero-copy" data-page="home">
+          <h1 data-i18n="heroTitle"></h1>
+          <p data-i18n="heroDescription"></p>
+          <a href="#galeria" class="hero-button" data-i18n="cta"></a>
+        </div>
+
+        <div class="hero-copy is-hidden" data-page="about">
+          <h1 data-i18n="aboutHeroTitle"></h1>
+          <p data-i18n="aboutHeroDescription"></p>
+        </div>
+      </header>
+
+      <main>
+        <div data-page="home">
+          <section id="galeria" class="gallery-section">
+            <h2 data-i18n="galleryTitle"></h2>
+            <p class="section-description" data-i18n="galleryDescription"></p>
+            <div id="gallery-grid" class="gallery-grid"></div>
+          </section>
+
+          <section class="contact-section">
+            <h2 data-i18n="contactTitle"></h2>
+            <p class="section-description" data-i18n="contactDescription"></p>
+
+            <form id="contact-form" class="contact-form">
+              <label>
+                <span data-i18n="formName"></span>
+                <input type="text" name="name" required />
+              </label>
+
+              <label>
+                <span data-i18n="formEmail"></span>
+                <input type="email" name="email" required />
+              </label>
+
+              <label>
+                <span data-i18n="formSubject"></span>
+                <input type="text" name="subject" required />
+              </label>
+
+              <label>
+                <span data-i18n="formMessage"></span>
+                <textarea name="message" rows="6" required></textarea>
+              </label>
+
+              <button type="submit" data-i18n="formButton"></button>
+            </form>
+          </section>
+        </div>
+
+        <section class="about-section is-hidden" data-page="about">
+          <h2 data-i18n="aboutTitle"></h2>
+          <p class="section-description" data-i18n="aboutDescription"></p>
+
+          <div class="about-grid">
+            <article class="about-card">
+              <h3 data-i18n="aboutJourneyTitle"></h3>
+              <p data-i18n="aboutJourneyText"></p>
+            </article>
+            <article class="about-card">
+              <h3 data-i18n="aboutStyleTitle"></h3>
+              <p data-i18n="aboutStyleText"></p>
+            </article>
+            <article class="about-card">
+              <h3 data-i18n="aboutExhibitionsTitle"></h3>
+              <p data-i18n="aboutExhibitionsText"></p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer data-i18n="footer"></footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
